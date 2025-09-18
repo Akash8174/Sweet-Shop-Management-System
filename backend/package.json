@@ -1,0 +1,26 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "vitest",
+    "dev": "nodemon src/server.js",
+    "test:watch": "vitest watch",
+    "test:coverage": "vitest run --coverage"
+  },
+  "keywords": [],
+  "author": "Urvish Patel",
+  "license": "ISC",
+  "description": "Sweet Shop Management System (Incubyte Task)",
+  "devDependencies": {
+    "nodemon": "^3.1.10",
+    "vitest": "^3.2.4"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.0",
+    "express": "^5.1.0",
+    "supertest": "^7.1.3"
+  }
+}
