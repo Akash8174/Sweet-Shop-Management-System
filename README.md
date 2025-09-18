@@ -26,7 +26,7 @@ This project demonstrates **backend API development, database integration, front
 ---
 
 ## 🛠️ Tech Stack
-**Backend:** Node.js (Express) + TypeScript + MongoDB/PostgreSQL  
+**Backend:** Node.js (Express) + JavaScript + MongoDB/PostgreSQL  
 **Frontend:** React + Vite + Material UI  
 **Auth:** JWT-based authentication  
 **Testing:** Jest + Supertest (backend) | React Testing Library (frontend)  
